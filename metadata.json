@@ -1,0 +1,6 @@
+{
+  "name": "명리도사 - 사주와 궁합",
+  "description": "명리학 대가와의 국문 상담, 대운의 흐름과 인연의 궁합 분석, 오행 기운의 형상화 및 정밀 사주 풀이 서비스를 수려하게 제공하는 전통 명리학 아카이브",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
